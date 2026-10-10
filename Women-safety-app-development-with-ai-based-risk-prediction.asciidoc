@@ -1,0 +1,36 @@
+Welcome to the ai-womens-safety-risk-prediction wiki!
+# AI-Powered Women's Safety & Risk Prediction
+
+## Project Overview
+This project is a women's safety web application prototype that demonstrates location awareness, safety risk assessment, and an SOS emergency workflow.
+
+## Problem Statement
+Women travelling alone or visiting unfamiliar places may face safety concerns and need accessible tools to assess risks and contact trusted people.
+
+## Proposed Solution
+The application provides a safety dashboard, illustrative risk levels, a location permission feature, trusted contact information, and a simulated SOS alert.
+
+## Features
+- Safety dashboard
+- Illustrative location map
+- Low, medium, and high risk display
+- Browser geolocation permission
+- SOS emergency demonstration
+- Personal safety checklist
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Target Users
+Women, students, and solo travellers.
+
+## Limitations
+This is a prototype. Risk scores use sample random values and are not validated AI predictions. The SOS button does not send actual emergency alerts.
+
+## Source Code
+[View the GitHub repository](https://github.com/prasathjec24-ctrl/ai-womens-safety-risk-prediction)
+
+## Demo Video
+Add your YouTube demonstration link here after uploading the video.
